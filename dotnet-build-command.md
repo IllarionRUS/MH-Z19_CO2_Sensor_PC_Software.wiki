@@ -1,3 +1,6 @@
+**cd C:\Repositories\C#\MH-Z19_CO2_Sensor_PC_Software\MH-Z19AppCore**
+Путь для перехода в командной строке
+
 **dotnet publish**
 Создает минимальную сборку, для работы программы требуется установленный Net Core (3.1).
 
